@@ -1,0 +1,6 @@
+{
+  "name": "HabitShift AI",
+  "description": "An enterprise-grade GenAI behavioral coaching engine specializing in addiction recovery and habit de-escalation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
